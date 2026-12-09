@@ -704,7 +704,7 @@ public class AlienEnduranceGame implements Minigame {
             kills++;
             killScore += killValue(a.kind);
             host.spawnExplosion(a.x, a.y, a.boss ? "big" : "ship");
-            SoundHelper.play(a.boss ? "explode_boss.wav" : "explode_ship.wav");
+            SoundHelper.play(a.boss ? "explode_boss.wav" : "explode_enemy.wav");
             if (a.boss) {
                 onBossKilled(a);
             }

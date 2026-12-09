@@ -1525,7 +1525,7 @@ public class MazeEscapeGame implements Minigame {
         ship.silenced = true;
         ship.view.setOpacity(0.25);
         host.spawnExplosion(ship.x, ship.y, "hit");
-        SoundHelper.play("explode_ship.wav");
+        SoundHelper.play("explode_enemy.wav");
         host.displayBanner("TURRET DOWN", Color.ORANGE, 0.9);
     }
 

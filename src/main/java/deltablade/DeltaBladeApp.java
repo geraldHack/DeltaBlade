@@ -3854,7 +3854,7 @@ public class DeltaBladeApp extends GameApplication implements MinigameHost {
             } else {
                 String explosionSize = (ec.getType() == EnemyComponent.EnemyType.TOUGH) ? "big" : "ship";
                 spawnExplosion(deathX, deathY, explosionSize);
-                SoundHelper.play("explode_ship.wav");
+                SoundHelper.play("explode_enemy.wav");
                 trySpawnPickup(deathX, deathY, ec.getType());
                 trySpawnRankMarker(deathX, deathY, ec.getType());
             }

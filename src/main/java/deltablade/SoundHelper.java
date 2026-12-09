@@ -36,7 +36,7 @@ public final class SoundHelper {
     private static final double TARGET_RMS = 32767.0 * Math.pow(10.0, -16.0 / 20.0);
     private static final double PEAK_CEILING = 32767.0 * Math.pow(10.0, -1.0 / 20.0);
     private static final String[] WARMUP_SOUNDS = {
-            "shot.wav", "enemy_shot.wav", "explode_ship.wav", "explode_boss.wav",
+            "shot.wav", "enemy_shot.wav", "explode_ship.wav", "explode_enemy.wav", "explode_boss.wav",
             "money.wav", "scoop.wav", "shield.wav", "ammo.wav", "weapon.wav",
             "autofire.wav", "extra.wav", "extra_life.wav", "extra_time.wav",
             "bonus_round.wav", "bonus_perfect.wav", "get_ready.wav", "rank_wave.wav",
